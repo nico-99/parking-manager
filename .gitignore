@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+
+# Vite / build output
+dist/
+dist-ssr/
+.vite/
+
+# Env files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# Coverage
+coverage/
+*.lcov
+
+# IDEs / editors
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Cache / temp
+.cache/
+.tmp/
+temp/
+*.tmp
+*.temp
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional: eslint cache
+.eslintcache
+
+# Optional: stylelint cache
+.stylelintcache
+
+# Optional: test caches
+.playwright/
+.cypress/
